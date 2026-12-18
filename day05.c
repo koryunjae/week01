@@ -1,3 +1,4 @@
+#include "day05_lib.h"
 #include "day04_lib.h"
 
 
@@ -44,8 +45,45 @@ int main(void) {
 #endif
 
 #if 0	
-int main(void) {
 
+int main(void) {
+	char str[10];
+	printf("%s\n", my_gets(str, SIZE(str)));
+
+
+	return 0;
+}
+#endif
+
+#if 0
+int main(void) {
+	char name[20] = "Tom & Jerry!";
+	//printf("%s\n", name);
+	printf("%s\n", to_upper(name));
+	return 0;
+}
+#endif
+
+#if 0 	
+int main(void) {
+	char* dessert = "apple";
+	char fruit[20] = "banana";
+	dessert = "banana";
+	strcpy(fruit, "apple");
+	//strcpy(dessert, "apple"); //런타임오류 
+	memcpy(fruit, "banana", sizeof("banana"));
+	memmove(fruit, "banana", sizeof("banana")); //이게더안전 cpy보다 
+	printf("% s % s\n", dessert, fruit);
+	return 0;
+}
+#endif
+
+#if 0	
+int main(void) {
+	char str[20] = "1234567890123456789";
+	//memcpy(str, str + 5, 10);
+	memmove(str, str + 5, 10);
+	printf("% s % s\n", str, str);
 	return 0;
 }
 #endif

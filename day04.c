@@ -1,5 +1,5 @@
 #include "day04_lib.h"
-#if 1
+#if 0
 
 int select_menu(void) {
 	int num = 0;

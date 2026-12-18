@@ -7,4 +7,6 @@
 #include <string.h>
 #define SIZE(a) (sizeof(a)/ sizeof((a)[0]))
 char* mystrcpy(char* to, const char* from);
+char* my_gets(char* str, int n);
+char* to_upper(char* str);
 #endif
