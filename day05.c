@@ -1,25 +1,8 @@
 #include "day04_lib.h"
 
 
-#if 1	
-char* mystrcpy(char* to, const char* from) {
-	char* save = to;
-	int i = -1;
-	do
-	{
-		i++;
-		save[i] = from[i];
-	} while (from[i]);
-	/*for (int i = 0;; i++)
-	{
-		save[i] = from[i];
-		if (from[i] == 0) {
-			save[i] = from[i];
-			break;
-		}
-	}*/
-	return save;
-}
+#if 0	
+
 int main(void) {
 	char str1[80] = "cat";
 	char str2[80];
@@ -52,7 +35,10 @@ int main(void) {
 
 #if 0	
 int main(void) {
-
+	char str[80] = "";
+	gets(str);
+	puts(str);
+	printf("[%s] Done!\n", str);
 	return 0;
 }
 #endif

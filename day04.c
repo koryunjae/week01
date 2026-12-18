@@ -1,7 +1,44 @@
 #include "day04_lib.h"
+#if 1
+
+int select_menu(void) {
+	int num = 0;
+	printf("+--------------+\n");
+	printf("+ 1. Find Min  +]\n");
+	printf("+ 1. Find Max  +]\n");
+	printf("+ 1. Sum       +]\n");
+	printf("+ 1. Avg       +]\n");
+	printf("+--------------+]\n");
+	printf("+ 1. Find Min  +]\n");
+	printf("+ Input Num:   +]\n");
+	scanf("%d", &num);
+	return num;
+}
+
+int main(void) {
+	int no = 0;
+	int arr[5] = { 8,4,2,9,5 };
+	int (*p[])(int*, int) = {0, find_min, find_max, sum_ary, avg_ary };
+	while (no = select_menu()) {
+		printf("%d\n", p[no](arr, SIZE(arr)));
+		/*switch (no) {5
+		case 1:
+			printf("%d\n", find_min(arr, SIZE(arr)));
+			break;
+		case 2:
+			printf("%d\n", find_max(arr, SIZE(arr)));
+			break;
+		case 3:
+			printf("%d\n", sum_ary(arr, SIZE(arr)));
+			break;
+		case 4:
+			printf("%d\n", avg_ary(arr, SIZE(arr)));
+			break;
+		}*/
+	}
+}
+#endif
 #if 0
-
-
 int main(void) {
 	int arr[5] = { 10,2,8,6,4 };
 	int (*fp)(int*, int) = find_max;
@@ -12,7 +49,7 @@ int main(void) {
 		printf("%d\n", fparr[i](arr, SIZE(arr)));
 	}
 	print_ary(arr, SIZE(arr));
-	printf("arr[3] - arr[0] = %d\n",( & arr[3] - &arr[0]));
+	printf("arr[3] - arr[0] = %d\n", (&arr[3] - &arr[0]));
 	//printf("min = %d\n", find_min(arr, SIZE(arr)));
 	//printf("max = %d\n", find_max(arr, SIZE(arr)));
 	//printf("sum = %d\n", sum_ary(arr, SIZE(arr)));
