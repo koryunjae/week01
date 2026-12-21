@@ -2,6 +2,38 @@
 #include "day04_lib.h"
 
 
+#if 0
+#define Tax_Rate 0.11
+
+double TaxA(int income) {
+#define Tax_Rate 0.03
+	return ((double)income * Tax_Rate);
+}
+
+double TaxB(int income) {
+	return ((double)income * Tax_Rate);
+}
+
+int main(void) {
+	printf("Tax_Rate (3%%) : %.1lf\n", TaxA(1000000));
+	printf("Tax_Rate (11%%) : %.1lf\n", TaxB(1000000));
+}
+#endif
+#if 0
+
+int main(void) {
+	int x = 10;
+	int y = 20;
+	int const* const a = &x;
+	int b = &a;
+	*(int**)b = &y;
+	printf("%p %p %p %p\n", &x, &y, a, b);
+	printf(" *a = %d , *b = %d\n", *a, **(int**)b);
+	return 0;
+}
+#endif
+
+
 #if 0	
 
 int main(void) {

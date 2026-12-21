@@ -36,12 +36,21 @@
     <ClCompile Include="day05_lib.c">
       <Filter>소스 파일</Filter>
     </ClCompile>
+    <ClCompile Include="day06.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="day06_lib.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="day04_lib.h">
       <Filter>헤더 파일</Filter>
     </ClInclude>
     <ClInclude Include="day05_lib.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="day06_lib.h">
       <Filter>헤더 파일</Filter>
     </ClInclude>
   </ItemGroup>
