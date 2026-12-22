@@ -142,11 +142,14 @@
     <ClCompile Include="day05_lib.c" />
     <ClCompile Include="day06.c" />
     <ClCompile Include="day06_lib.c" />
+    <ClCompile Include="day07.c" />
+    <ClCompile Include="day07_lib.c" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="day04_lib.h" />
     <ClInclude Include="day05_lib.h" />
     <ClInclude Include="day06_lib.h" />
+    <ClInclude Include="day07_lib.h" />
   </ItemGroup>
   <ItemGroup>
     <Text Include="data01.txt" />

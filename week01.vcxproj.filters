@@ -42,6 +42,12 @@
     <ClCompile Include="day06_lib.c">
       <Filter>소스 파일</Filter>
     </ClCompile>
+    <ClCompile Include="day07.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="day07_lib.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="day04_lib.h">
@@ -51,6 +57,9 @@
       <Filter>헤더 파일</Filter>
     </ClInclude>
     <ClInclude Include="day06_lib.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="day07_lib.h">
       <Filter>헤더 파일</Filter>
     </ClInclude>
   </ItemGroup>
