@@ -61,7 +61,7 @@ int main(void) {
 #endif
 
 
-#if 1
+#if 0
 
 int main(void) {
 	int a = 0, b = 5;
