@@ -84,5 +84,7 @@
   <ItemGroup>
     <Text Include="data01.txt" />
     <Text Include="scores.txt" />
+    <Text Include="data02.txt" />
+    <Text Include="data03.txt" />
   </ItemGroup>
 </Project>
