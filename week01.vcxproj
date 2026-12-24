@@ -146,6 +146,8 @@
     <ClCompile Include="day07_lib.c" />
     <ClCompile Include="day08.c" />
     <ClCompile Include="day08_lib.c" />
+    <ClCompile Include="day09.c" />
+    <ClCompile Include="day09_lib.c" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="day04_lib.h" />
@@ -153,6 +155,7 @@
     <ClInclude Include="day06_lib.h" />
     <ClInclude Include="day07_lib.h" />
     <ClInclude Include="day08_lib.h" />
+    <ClInclude Include="day09_lib.h" />
   </ItemGroup>
   <ItemGroup>
     <Text Include="data01.txt" />

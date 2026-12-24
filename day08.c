@@ -176,7 +176,7 @@ int main(void) {
 	return 0;
 }
 #endif
-#if 1 
+#if 0 
 int compInt(const void* a, const void* b) {
 	if (*(int*)a > *(int*)b) return 1;
 	if (*(int*)a < *(int*)b) return -1;
