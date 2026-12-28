@@ -4,7 +4,7 @@
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 #include <stdint.h>
-#define SIZE(a) (sizeof(a)/ sizeof((a)[0]))
+//#define SIZE(a) (sizeof(a)/ sizeof((a)[0]))
 void print_ary(int* arr, int n);
 void get_data(int* arr, int n);
 void swap(int* ap, int* bp);

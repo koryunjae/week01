@@ -165,6 +165,7 @@
     <Text Include="data02.txt" />
     <Text Include="data03.txt" />
     <Text Include="scores.txt" />
+    <Text Include="student.txt" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

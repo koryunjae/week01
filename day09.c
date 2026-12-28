@@ -349,8 +349,38 @@ int main(void) {
 	return 0;
 }
 #endif
-#if 0 
+#if 0
+
+// a 배열은 func1이 종료되면 메모리가 반환되어 사용할 수 없다.
+int* func1(void) {
+	int a[10] = { 1,2,3,4,5,6,7,8,9,10 };
+	return a;
+}
+
+// a 배열은 func2가 종료되어도 메모리가 반환되지 않는다.
+// 프로그램 시작 전에 메모리가 할당되고, 종료 시 반환된다.
+int* func2(void) {
+	static int a[10] = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };
+	return a;
+}
+
+void print_data(int* data, int N) {
+	int i;
+	for (i = 0; i < N; i++) {
+		printf("%d ", data[i]);
+	}
+	printf("\n");
+}
+
 int main(void) {
+	int* temp;
+
+	temp = func1();
+	print_data(temp, 10);  // 오동작(정의되지 않은 동작)
+
+	temp = func2();
+	print_data(temp, 10);  // 정상 동작
+
 	return 0;
 }
 #endif
