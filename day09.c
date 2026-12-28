@@ -283,7 +283,7 @@ return 0;
 
 }
 #endif
-#if 1
+#if 0
 // fopen()    파일 열기
 // fclose(fp)    파일 닫기
 // fseek(fp, 0, SEEK_END)    파일 위치를 끝으로 이동
