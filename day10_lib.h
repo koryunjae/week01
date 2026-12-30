@@ -1,6 +1,6 @@
 //#pragma once
-#ifndef __DAY09_LIB_H__
-#define __DAY09_LIB_H__
+#ifndef __DAY10_LIB_H__
+#define __DAY10_LIB_H__
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 #include <stdint.h>
